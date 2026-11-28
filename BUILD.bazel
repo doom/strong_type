@@ -1,0 +1,14 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "strong_type",
+    hdrs = [
+        "include/st/is_strong_type.hpp",
+        "include/st/st.hpp",
+        "include/st/traits.hpp",
+        "include/st/type.hpp",
+        "include/st/unwrap.hpp",
+    ],
+    includes = ["include"],
+    visibility = ["//visibility:public"],
+)
